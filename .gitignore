@@ -1,0 +1,4 @@
+# 個人の勤怠記録や書き出したファイルは含めない
+*.csv
+*.xlsx
+KintaiDiag.txt

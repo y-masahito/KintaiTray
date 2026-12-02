@@ -1,0 +1,3 @@
+# スクリプトは改行(CRLF)とBOMをそのまま保つ（Windows PowerShell 5.1 が日本語を正しく読むため）
+*.ps1 -text
+*.vbs -text
